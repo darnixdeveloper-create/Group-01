@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FOODLY - Fresh food, delivered with love.">
+  <title>FOODLY | Food Ordering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="announcement">Free delivery on orders above TSh 50,000 <span>•</span> Freshly made, always.</div>
+  <header class="header">
+    <a class="brand" href="index.html"><span class="brand-mark">F</span><span>foodly<span class="brand-dot">.</span><small>FOOD, MADE HAPPY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="nav" id="mainNav">
+      <a class="active" href="index.html">Home</a><a href="#menu">Our Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="cart-link" href="cart.html" aria-label="Shopping cart">♧ <span>Cart</span><b id="cartCount">0</b></a>
+      <a class="btn btn-small" href="#menu">Order now <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD. GOOD MOOD.</div>
+        <h1>Your cravings.<br><em>Our mission.</em></h1>
+        <p class="hero-text">Delicious meals, made fresh and delivered right to your door. Your next favourite bite is just a few clicks away.</p>
+        <div class="hero-actions"><a class="btn" href="#menu">Explore menu <span>↗</span></a><a class="text-link" href="#popular">Discover popular dishes <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatars"><span>J</span><span>A</span><span>M</span><span>+</span></div><div><strong>1,200+ happy customers</strong><small>Good food brings us together.</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <img class="hero-food" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=85" alt="Fresh gourmet burger">
+        <div class="floating-tag tag-rating"><span>★★★★★</span><strong>4.9/5</strong><small>Customer rating</small></div>
+        <div class="floating-tag tag-delivery"><span class="delivery-icon">⌁</span><div><strong>Fast delivery</strong><small>At your doorstep</small></div></div>
+        <div class="hero-sticker">FRESH<br> & TASTY</div>
+      </div>
+    </section>
+
+    <section class="category-section section-wrap" id="menu">
+      <div class="section-heading"><div><div class="eyebrow">WHAT ARE YOU IN THE MOOD FOR?</div><h2>Explore our <em>menu</em></h2></div><a class="text-link" href="menu.html">View full menu <span>→</span></a></div>
+      <div class="category-list" id="categoryList">
+        <button class="category-chip selected" data-category="All"><span>✦</span> All dishes</button>
+        <button class="category-chip" data-category="Burgers"><span>🍔</span> Burgers</button>
+        <button class="category-chip" data-category="Pizza"><span>🍕</span> Pizza</button>
+        <button class="category-chip" data-category="Chicken"><span>🍗</span> Chicken</button>
+        <button class="category-chip" data-category="Local"><span>🍛</span> Local food</button>
+        <button class="category-chip" data-category="Drinks"><span>🥤</span> Drinks</button>
+      </div>
+    </section>
+
+    <section class="popular-section section-wrap" id="popular">
+      <div class="section-heading compact"><div><div class="eyebrow">HANDPICKED FOR YOU</div><h2>Popular <em>right now</em></h2></div><div class="menu-search"><span>⌕</span><input id="foodSearch" type="search" placeholder="Search dishes..."></div></div>
+      <div class="food-grid" id="foodGrid"></div>
+      <div class="center-action"><a class="btn btn-outline" href="menu.html">See all dishes <span>→</span></a></div>
+    </section>
+
+    <section class="promo section-wrap">
+      <div class="promo-copy"><div class="eyebrow">A LITTLE SOMETHING EXTRA</div><h2>Good food.<br><em>Better deals.</em></h2><p>Make your meal a little more special. Explore our daily picks and enjoy more of what you love.</p><a class="btn btn-light" href="menu.html">Find your deal <span>↗</span></a></div>
+      <div class="promo-image"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85" alt="Delicious burger and fries"><span class="promo-bubble">MADE<br>WITH ♥</span></div>
+    </section>
+
+    <section class="features section-wrap" id="about">
+      <div class="feature"><span class="feature-icon">✦</span><div><strong>Fresh ingredients</strong><small>Quality you can taste in every bite.</small></div></div>
+      <div class="feature"><span class="feature-icon">⌁</span><div><strong>Quick delivery</strong><small>We bring happiness to your door.</small></div></div>
+      <div class="feature"><span class="feature-icon">♡</span><div><strong>Made with love</strong><small>Every meal gets our full attention.</small></div></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact"><div class="footer-main section-wrap"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">F</span><span>foodly<span class="brand-dot">.</span><small>FOOD, MADE HAPPY</small></span></a><p>Good food makes every day better. Find your favourite and let us handle the rest.</p></div><div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Our menu</a><a href="#about">About us</a></div><div><h4>Get in touch</h4><a href="mailto:hello@foodly.example">hello@foodly.example</a><a href="tel:+255700000000">+255 700 000 000</a><span>Dar es Salaam, Tanzania</span></div><div><h4>Opening hours</h4><span>Mon – Sat: 9:00 – 22:00</span><span>Sunday: 10:00 – 20:00</span></div></div><div class="footer-bottom section-wrap"><span>© 2026 FOODLY. Student group project.</span><span>Made for food lovers <b>♥</b></span></div></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/products.js"></script><script src="js/main.js"></script>
+</body>
+</html>
