@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Checkout | FOODLY
+  </title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     F
+    </span>
+    <span>
+     foodly
+     <span class="brand-dot">
+      .
+     </span>
+     <small>
+      FOOD, MADE HAPPY
+     </small>
+    </span>
+   </a>
+   <nav class="nav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="menu.html">
+     Our Menu
+    </a>
+   </nav>
+   <div class="header-actions">
+    <a class="cart-link" href="cart.html">
+     ♧
+     <span>
+      Cart
+     </span>
+     <b id="cartCount">
+      0
+     </b>
+    </a>
+   </div>
+  </header>
+  <main class="page-main section-wrap">
+   <div class="eyebrow">
+    ONE LAST STEP
+   </div>
+   <h1 class="page-title">
+    Complete your
+    <em>
+     order
+    </em>
+   </h1>
+   <p class="page-intro">
+    Tell us where to bring your food.
+   </p>
+   <div class="checkout-layout">
+    <form class="checkout-form" id="checkoutForm">
+     <h2>
+      Delivery details
+     </h2>
+     <div class="form-grid">
+      <label>
+       Full name
+       <input name="name" placeholder="e.g. Amina John" required=""/>
+      </label>
+      <label>
+       Phone number
+       <input name="phone" pattern="[0-9+ ]{9,15}" placeholder="+255 7xx xxx xxx" required="" type="tel"/>
+      </label>
+      <label class="full">
+       Delivery address
+       <textarea name="address" placeholder="Street, area, building or nearby landmark" required="" rows="3"></textarea>
+      </label>
+      <label>
+       Delivery area
+       <input name="area" placeholder="e.g. Mikocheni" required=""/>
+      </label>
+      <label>
+       Payment preference
+       <select name="payment" required="">
+        <option value="">
+         Choose a method
+        </option>
+        <option>
+         Cash on delivery
+        </option>
+        <option>
+         Mobile money (demo selection)
+        </option>
+        <option>
+         Card (demo selection)
+        </option>
+       </select>
+      </label>
+      <label class="full">
+       Order notes (optional)
+       <textarea name="notes" placeholder="Any special instructions?" rows="2"></textarea>
+      </label>
+     </div>
+     <p class="form-note">
+      Demo project: selecting a payment method does not process a real payment.
+     </p>
+     <button class="btn" type="submit">
+      Place demo order
+      <span>
+       &rarr;
+      </span>
+     </button>
+    </form>
+    <aside class="summary-card" id="checkoutSummary">
+    </aside>
+   </div>
+  </main>
+  <footer class="footer">
+   <div class="footer-bottom section-wrap">
+    <span>
+     &copy; 2026 FOODLY. Student group project.
+    </span>
+    <a href="cart.html">
+     Back to cart
+    </a>
+   </div>
+  </footer>
+  <div class="toast" id="toast">
+  </div>
+  <script src="js/products.js">
+  </script>
+  <script src="js/checkout.js">
+  </script>
+ </body>
+</html>
+

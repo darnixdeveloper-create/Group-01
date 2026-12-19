@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Our Menu | FOODLY
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="header">
+   <a class="brand" href="index.html">
+    <span class="brand-mark">
+     F
+    </span>
+    <span>
+     foodly
+     <span class="brand-dot">
+      .
+     </span>
+     <small>
+      FOOD, MADE HAPPY
+     </small>
+    </span>
+   </a>
+   <button class="menu-toggle" id="menuToggle">
+    ☰
+   </button>
+   <nav class="nav" id="mainNav">
+    <a href="index.html">
+     Home
+    </a>
+    <a class="active" href="menu.html">
+     Our Menu
+    </a>
+    <a href="index.html#about">
+     About
+    </a>
+    <a href="index.html#contact">
+     Contact
+    </a>
+   </nav>
+   <div class="header-actions">
+    <a class="cart-link" href="cart.html">
+     ♧
+     <span>
+      Cart
+     </span>
+     <b id="cartCount">
+      0
+     </b>
+    </a>
+   </div>
+  </header>
+  <main class="page-main section-wrap">
+   <div class="eyebrow">
+    MADE FRESH, JUST FOR YOU
+   </div>
+   <h1 class="page-title">
+    Our
+    <em>
+     menu
+    </em>
+   </h1>
+   <p class="page-intro">
+    Find something delicious for every mood. Made fresh and served with love.
+   </p>
+   <div class="menu-toolbar">
+    <div class="category-list" id="categoryList">
+     <button class="category-chip selected" data-category="All">
+      All dishes
+     </button>
+     <button class="category-chip" data-category="Burgers">
+      🍔 Burgers
+     </button>
+     <button class="category-chip" data-category="Pizza">
+      🍕 Pizza
+     </button>
+     <button class="category-chip" data-category="Chicken">
+      🍗 Chicken
+     </button>
+     <button class="category-chip" data-category="Local">
+      🍛 Local food
+     </button>
+     <button class="category-chip" data-category="Drinks">
+      🥤 Drinks
+     </button>
+    </div>
+    <div class="menu-search">
+     <span>
+      &telrec;
+     </span>
+     <input id="foodSearch" placeholder="Search dishes..." type="search"/>
+    </div>
+   </div>
+   <div class="food-grid menu-grid" id="foodGrid">
+   </div>
+  </main>
+  <footer class="footer">
+   <div class="footer-bottom section-wrap">
+    <span>
+     &copy; 2026 FOODLY. Student group project.
+    </span>
+    <a href="index.html">
+     Back to home &uarr;
+    </a>
+   </div>
+  </footer>
+  <div class="toast" id="toast">
+  </div>
+  <script src="js/products.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>
+
